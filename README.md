@@ -1,428 +1,134 @@
-
-<!-- ====================================================== -->
-<!--           SHANKAR TIKARAM | AI ENGINEER PROFILE         -->
-<!-- ====================================================== -->
-
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/ShankarTikaram/ShankarTikaram/main/assets/neural-banner.svg?v=3" width="100%" alt="Shankar Tikaram AI Engineering Portfolio"/>
-
-<br/>
-
-<a href="https://github.com/ShankarTikaram">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=FFCC00&center=true&vCenter=true&width=850&lines=Initializing+AI+Engineering+Profile...;Aspiring+Junior+AI%2FML+Engineer;Computer+Vision+%7C+Deep+Learning;Exploring+the+Future+of+AI;Learn.+Experiment.+Engineer.+Innovate." alt="AI Engineering Introduction"/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/AVAILABLE-FEBRUARY_2027-006A44?style=for-the-badge&labelColor=161B22&logo=calendar&logoColor=white"/>
-
-<br/><br/>
-
-<img src="./assets/gold-artificial-intelligence.svg" alt="MSc ARTIFICIAL INTELLIGENCE"/>
-<img src="https://img.shields.io/badge/KTU-LITHUANIA-006A44?style=for-the-badge&labelColor=161B22"/>
-<img src="https://img.shields.io/badge/ERASMUS%2B-INSA_TOULOUSE-C1272D?style=for-the-badge&labelColor=161B22"/>
-
-<br/><br/>
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://flagcdn.com/w160/in.png" width="65" alt="India"/>
-      <br/>
-      <b>INDIA</b>
-      <br/>
-      Bachelor's
-    </td>
-    <td align="center" width="25%">
-      <img src="https://flagcdn.com/w160/lt.png" width="65" alt="Lithuania"/>
-      <br/>
-      <b>LITHUANIA</b>
-      <br/>
-      Master's
-    </td>
-    <td align="center" width="25%">
-      <img src="https://flagcdn.com/w160/fr.png" width="65" alt="France"/>
-      <br/>
-      <b>FRANCE</b>
-      <br/>
-      Erasmus+
-    </td>
-    <td align="center" width="25%">
-      <img src="https://flagcdn.com/w160/eu.png" width="65" alt="European Union"/>
-      <br/>
-      <b>EUROPE</b>
-      <br/>
-      Career Goals
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <b>International Education · European Career Ambitions</b>
-</p>
-
-<br/>
-
-<a href="https://github.com/ShankarTikaram?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-003399?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="#03--featured-projects">
-  <img src="https://img.shields.io/badge/FEATURED_PROJECTS-2457C5?style=for-the-badge&logo=rocket&logoColor=white"/>
-</a>
-
+  <img src="./assets/neural-banner.svg" width="100%" alt="Dark navy neural-network banner" />
+  <h1>Shankar Tikaram</h1>
+  <p><strong>Aspiring Junior AI/ML Engineer · Computer Vision · Applied Machine Learning</strong></p>
+  <a href="https://github.com/ShankarTikaram">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=FFCC00&amp;center=true&amp;vCenter=true&amp;width=610&amp;lines=Computer+Vision+%7C+Deep+Learning;Explainable+AI+%7C+Neural+Rendering;Edge+AI+%7C+Geospatial+AI" width="610" alt="Computer vision, deep learning, explainable AI, neural rendering, Edge AI and geospatial AI" />
+  </a>
+  <p>
+    <img src="https://img.shields.io/badge/AVAILABLE-FEBRUARY_2027-006A44?style=for-the-badge&amp;labelColor=161B22" alt="Available February 2027" />
+  </p>
+  <p>
+    <img src="./assets/gold-artificial-intelligence.svg" alt="MSc Artificial Intelligence" />
+    <img src="https://img.shields.io/badge/KTU-LITHUANIA-006A44?style=for-the-badge&amp;labelColor=161B22" alt="Kaunas University of Technology, Lithuania" />
+    <img src="https://img.shields.io/badge/ERASMUS%2B-INSA_TOULOUSE-C1272D?style=for-the-badge&amp;labelColor=161B22" alt="Erasmus+ at INSA Toulouse" />
+  </p>
+  <p><a href="#featured-projects">Featured projects</a> · <a href="https://github.com/ShankarTikaram?tab=repositories">All repositories</a></p>
 </div>
 
----
+I’m pursuing an MSc in Artificial Intelligence at Kaunas University of Technology and spending an Erasmus+ semester at INSA Toulouse. My project work covers model development and evaluation in Python, with a focus on computer vision, explainable AI and reproducibility. I also work on containerized microservices and have contributed to a team experiment on LLM code generation.
 
-## 01 // System Profile
+I’m based in Toulouse, France during my exchange and available from **February 2027** for Junior AI/ML Engineer, Computer Vision Engineer and Graduate Trainee roles.
 
-```yaml
-identity:
-  name: Shankar Tikaram
-  role: Aspiring Junior AI/ML Engineer
-  education: MSc Artificial Intelligence
-  university: Kaunas University of Technology
-  exchange: INSA Toulouse, France
-  location: Toulouse, France
-  availability: February 2027
-
-technical_focus:
-  - Computer Vision
-  - Machine Learning
-  - Deep Learning
-  - Explainable AI
-
-currently_exploring:
-  - Large Language Models
-  - Retrieval-Augmented Generation
-  - AI Agents and Agentic Systems
-  - Docker and MLOps
-```
-
-I am a Master's student in Artificial Intelligence at Kaunas University of Technology (KTU), Lithuania, currently pursuing an Erasmus+ exchange at INSA Toulouse, France.
-
-My focus is on developing practical AI solutions through machine learning, deep learning and computer vision, with a particular interest in reliable, explainable and reproducible intelligent systems.
-
-I am building my engineering portfolio through hands-on experimentation, model development, evaluation and modular software implementation.
-
----
-
-## 02 // Technology Stack
-
-<div align="center">
-
-### Programming & Databases
-
-<img src="https://img.shields.io/badge/Python-003399?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-003399?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
-### Artificial Intelligence & Machine Learning
-
-<img src="https://img.shields.io/badge/PyTorch-C1272D?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="./assets/gold-tensorflow.svg" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-003399?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-003399?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLOv8-006A44?style=for-the-badge&logo=ultralytics&logoColor=white"/>
-
-### Data Science & Visualization
-
-<img src="https://img.shields.io/badge/NumPy-003399?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-003399?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-003399?style=for-the-badge"/>
-
-### Engineering Environment
-
-<img src="https://img.shields.io/badge/VS_Code-003399?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-C1272D?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Anaconda-006A44?style=for-the-badge&logo=anaconda&logoColor=white"/>
-<img src="./assets/gold-jupyter.svg" alt="Jupyter"/>
-<img src="./assets/gold-google-colab.svg" alt="Google Colab"/>
-<img src="https://img.shields.io/badge/CUDA-006A44?style=for-the-badge&logo=nvidia&logoColor=white"/>
-
-</div>
-
----
-
-## 03 // Featured Projects
+## Featured Projects
 
 ### Thermal Infrared Object Detection with YOLOv8s
 
-<img src="https://img.shields.io/badge/DOMAIN-COMPUTER_VISION-006A44?style=flat-square&labelColor=161B22"/>
-<img src="https://img.shields.io/badge/MODEL-YOLOv8s-003399?style=flat-square&labelColor=161B22"/>
-<img src="./assets/gold-transfer-learning.svg" alt="METHOD TRANSFER LEARNING"/>
+**Computer Vision · Object Detection**
 
-Exploring object detection in low-light environments using thermal infrared imagery and YOLOv8s transfer learning to detect humans and dogs.
+![Python](https://img.shields.io/badge/Python-003399?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-C1272D?style=flat-square) ![Ultralytics YOLOv8s](https://img.shields.io/badge/Ultralytics_YOLOv8s-006A44?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-003399?style=flat-square)
 
-<div align="center">
+Fine-tuned YOLOv8s to detect people and dogs in thermal infrared images. The original 20-image test set yielded **86.87% mAP50**, **70.23% mAP50–95**, **87.70% precision** and **83.13% recall**. These historical scores await independent reproduction, and the original checkpoint is unavailable.
 
-<img src="https://raw.githubusercontent.com/ShankarTikaram/thermal-object-detection-yolov8/main/assets/test-predictions.png" width="85%" alt="Original thermal object detection test predictions"/>
+<img src="https://raw.githubusercontent.com/ShankarTikaram/thermal-object-detection-yolov8/main/assets/test-predictions.png" width="640" alt="Original thermal test predictions with person and dog bounding boxes" />
 
-<br/><br/>
+[View the thermal detection repository](https://github.com/ShankarTikaram/thermal-object-detection-yolov8)
 
-<img src="https://img.shields.io/badge/mAP%400.5-86.87%25-006A44?style=for-the-badge&labelColor=161B22"/>
-<img src="https://img.shields.io/badge/mAP%400.5%3A0.95-70.23%25-003399?style=for-the-badge&labelColor=161B22"/>
-<img src="https://img.shields.io/badge/SOFTWARE_TESTS-13_PASSED-006A44?style=for-the-badge&labelColor=161B22"/>
+### Explainable AI for Network Intrusion Detection
 
-</div>
+**Machine Learning · Cybersecurity · Explainable AI**
 
-| Project Component | Details |
-| :--- | :--- |
-| Architecture | YOLOv8s |
-| Framework | PyTorch / Ultralytics |
-| Dataset | 203 thermal infrared images |
-| Training images | 142 |
-| Validation images | 41 |
-| Held-out test images | 20 |
-| Detection classes | Person and Dog |
-| Engineering | Modular Python workflows |
-| Software validation | 13 passing tests |
+![scikit-learn](https://img.shields.io/badge/scikit--learn-003399?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-006A44?style=flat-square) ![LIME](https://img.shields.io/badge/LIME-003399?style=flat-square) ![TreeSHAP](https://img.shields.io/badge/TreeSHAP-C1272D?style=flat-square)
 
-The detection metrics are historical results from the original experiment. The original model checkpoint is unavailable, and the reported detection scores have not been independently reproduced.
+Developed Python experiments with Decision Tree and LightGBM for multiclass network-flow classification, comparing explanation stability and local surrogate fidelity. Both classifiers reached a historical **macro F1 of about 0.987** on 236,079 held-out flows from the final five-class CIC subset. Pre-split imputation and possible session overlap introduce leakage risks and limit what the score says about new traffic.
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/ShankarTikaram/Explainable-ai-intrusion-detection/main/assets/stability_by_dataset_model_method.png" width="640" alt="Original comparison of top-feature stability across datasets, classifiers and explanation methods" />
 
-<a href="https://github.com/ShankarTikaram/thermal-object-detection-yolov8">
-  <img src="https://img.shields.io/badge/ACCESS_SOURCE_CODE-006A44?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://github.com/ShankarTikaram/thermal-object-detection-yolov8#readme">
-  <img src="https://img.shields.io/badge/TECHNICAL_DOCUMENTATION-003399?style=for-the-badge&logo=readthedocs&logoColor=white"/>
-</a>
+[View the intrusion detection repository](https://github.com/ShankarTikaram/Explainable-ai-intrusion-detection)
 
-</div>
+### Neural Radiance Fields for Novel View Synthesis and 3D Mesh Extraction
 
----
+**3D Computer Vision · Neural Rendering**
 
-## 04 // Research & Technical Interests
+![PyTorch](https://img.shields.io/badge/PyTorch-C1272D?style=flat-square) ![NeRF](https://img.shields.io/badge/NeRF-003399?style=flat-square) ![Marching cubes](https://img.shields.io/badge/Marching_cubes-006A44?style=flat-square)
 
-<table>
-<tr>
-<td width="33%" align="center">
+Implemented NeRF volume rendering in Python for novel-view synthesis and used marching cubes to extract a mesh from the learned density field. On 10 held-out views, the historical PSNR was **24.77 dB** with 100 training views, **23.68 dB** with 50 and **22.78 dB** with 20.
 
-### Computer Vision
+<img src="https://raw.githubusercontent.com/ShankarTikaram/NeRF-Novel-View-Synthesis-and-Mesh-Extraction/main/results/loss_curves.png" width="640" alt="Original NeRF training-loss curves for the 100-, 50- and 20-view runs" />
 
-Object Detection  
-Image Processing  
-Image Segmentation
+[View the neural rendering repository](https://github.com/ShankarTikaram/NeRF-Novel-View-Synthesis-and-Mesh-Extraction)
 
-</td>
-<td width="33%" align="center">
+### Edge AI for Fall-Related Posture Detection Using INT8 Autoencoders
 
-### Deep Learning
+**Embedded AI · Anomaly Detection · Model Optimization**
 
-Neural Networks  
-Transfer Learning  
-Model Evaluation
+![TensorFlow](https://img.shields.io/badge/TensorFlow-C1272D?style=flat-square) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-003399?style=flat-square) ![INT8 quantization](https://img.shields.io/badge/INT8_quantization-006A44?style=flat-square)
 
-</td>
-<td width="33%" align="center">
+Used Python to evaluate autoencoder reconstruction error for scoring fall-related posture in individual person crops. The selected INT8 model was **about 105 kB** and achieved a historical offline **AUROC of 0.823**. The Edge TPU compiler mapped **7 of 15 operations**. The study covers offline, single-frame posture scoring and compiler analysis. Hardware execution and real-time performance remain unverified.
 
-### Explainable AI
+<img src="https://raw.githubusercontent.com/ShankarTikaram/Edge-AI-Fall-Posture-Detection/main/assets/posture-pipeline.png" width="640" alt="Public diagram of the offline TensorFlow Lite posture scoring workflow and Edge TPU compiler analysis" />
 
-Model Interpretability  
-Feature Importance  
-Trustworthy AI
+[View the Edge AI repository](https://github.com/ShankarTikaram/Edge-AI-Fall-Posture-Detection)
 
-</td>
-</tr>
-<tr>
-<td width="33%" align="center">
+### Geospatial AI for Road Network Extraction, Graph Refinement and Map Matching
 
-### Geospatial AI
+**Geospatial AI · Master’s Thesis Research**
 
-Remote Sensing  
-Geospatial Imagery  
-Road Extraction
+**Ongoing research · Private repository**
 
-</td>
-<td width="33%" align="center">
+![PyTorch](https://img.shields.io/badge/PyTorch-C1272D?style=flat-square) ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-006A44?style=flat-square) ![Graph neural networks](https://img.shields.io/badge/Graph_neural_networks-003399?style=flat-square)
 
-### Generative AI
+Investigating AI-driven road network extraction from aerial imagery and OpenStreetMap to support emergency routing applications. The Python and PyTorch workflow combines geospatial processing, semantic segmentation, road graph extraction, graph neural networks for refinement and HMM-based map matching, with an emphasis on reproducibility and failure-mode analysis.
 
-Generative Models  
-Neural Representations  
-NeRF
+### LLM Code Generation and Evaluation
 
-</td>
-<td width="33%" align="center">
+**Generative AI · Collaborative Research**
 
-### Language Models
+![Python](https://img.shields.io/badge/Python-003399?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-C1272D?style=flat-square)
 
-LLM Evaluation  
-Code Generation  
-Intelligent Systems
-
-</td>
-</tr>
-</table>
-
----
-
-## 05 // Learning Roadmap
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/01-LARGE_LANGUAGE_MODELS-006A44?style=for-the-badge&labelColor=161B22"/>
-
-↓
-
-<img src="./assets/gold-retrieval-augmented-generation.svg" alt="02 RETRIEVAL AUGMENTED GENERATION"/>
-
-↓
-
-<img src="https://img.shields.io/badge/03-AI_AGENTS_AND_AGENTIC_SYSTEMS-C1272D?style=for-the-badge&labelColor=161B22"/>
-
-↓
-
-<img src="https://img.shields.io/badge/04-DOCKER_AND_CONTAINERIZATION-003399?style=for-the-badge&labelColor=161B22"/>
+Team Horizon is a collaborative code-generation and evaluation project. My contribution was preparing MBPP benchmark tasks and documenting the preparation in a Jupyter notebook and dataset notes through a merged pull request.
 
-↓
+[View the original Team Horizon repository](https://github.com/Yogadarsa/Team-Horizon) · [View my dataset preparation pull request](https://github.com/Yogadarsa/Team-Horizon/pull/1)
 
-<img src="https://img.shields.io/badge/05-MLOPS_AND_MODEL_DEPLOYMENT-006A44?style=for-the-badge&labelColor=161B22"/>
+### Kubernetes-Based E-Commerce Microservices Architecture
 
-</div>
+**Cloud Infrastructure · Distributed Software Engineering**
 
-These are my current and future learning priorities as I work towards becoming a well-rounded AI/ML engineer.
+![C#](https://img.shields.io/badge/C%23-003399?style=flat-square) ![.NET 9](https://img.shields.io/badge/.NET_9-C1272D?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-003399?style=flat-square) ![Kubernetes](https://img.shields.io/badge/Kubernetes-003399?style=flat-square) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-006A44?style=flat-square)
 
----
+Designed a containerized MVC storefront, Catalog API, Inventory API, Orders API and notification worker with ASP.NET Core. The design combines REST communication, Kubernetes services and NGINX Ingress with an event-driven checkout using RabbitMQ and MassTransit. The repository passed offline source and configuration checks. Builds, cluster rollout and broker delivery remain unverified. This project complements my AI/ML work with experience in distributed service design.
 
-## 06 // International Academic Journey
+<img src="https://raw.githubusercontent.com/ShankarTikaram/Kubernetes-Ecommerce-Microservices/main/assets/architecture.svg" width="640" alt="Public e-commerce architecture diagram showing the storefront, APIs, NGINX Ingress, message broker and notification worker" />
 
-<table>
-<tr>
-<td width="33%" align="center">
-<img src="https://flagcdn.com/w160/in.png" width="90" height="60" alt="India"/>
-<h3>INDIA</h3>
-<img src="https://img.shields.io/badge/ACADEMIC-FOUNDATION-003399?style=flat-square&labelColor=161B22"/>
-</td>
+[View the microservices repository](https://github.com/ShankarTikaram/Kubernetes-Ecommerce-Microservices)
 
-<td width="33%" align="center">
-<img src="https://flagcdn.com/w160/lt.png" width="90" height="60" alt="Lithuania"/>
-<h3>LITHUANIA</h3>
-<img src="https://img.shields.io/badge/AI-SPECIALIZATION-006A44?style=flat-square&labelColor=161B22"/>
-</td>
+## Technical Skills
 
-<td width="33%" align="center">
-<img src="https://flagcdn.com/w160/fr.png" width="90" height="60" alt="France"/>
-<h3>FRANCE</h3>
-<img src="https://img.shields.io/badge/INTERNATIONAL-EXCHANGE-C1272D?style=flat-square&labelColor=161B22"/>
-</td>
-</tr>
+- **Programming and data** — Python, SQL, C#
+- **AI and machine learning** — scikit-learn, PyTorch, TensorFlow, LightGBM
+- **Computer vision and neural rendering** — YOLOv8, OpenCV, NeRF
+- **Explainable AI** — LIME, SHAP
+- **Edge AI** — TensorFlow Lite, INT8 quantization
+- **Geospatial AI** — OpenStreetMap, semantic segmentation, graph neural networks
+- **Software infrastructure** — ASP.NET Core, Docker, Kubernetes, RabbitMQ
+- **Development tools** — VS Code, Git, GitHub, Jupyter, Kaggle
 
-<tr>
-<td align="center">
-<b>MVJ College of Engineering</b>
-</td>
-<td align="center">
-<b>Kaunas University of Technology</b>
-</td>
-<td align="center">
-<b>INSA Toulouse</b>
-</td>
-</tr>
+I’m continuing to develop my skills in LLM experimentation, Docker and Git/GitHub through project work.
 
-<tr>
-<td align="center">
-Bachelor of Engineering
-</td>
-<td align="center">
-Master of Science
-</td>
-<td align="center">
-Erasmus+ Exchange
-</td>
-</tr>
+## Academic Journey
 
-<tr>
-<td align="center">
-<b>Information Science and Engineering</b>
-</td>
-<td align="center">
-<b>Artificial Intelligence in Computer Science</b>
-</td>
-<td align="center">
-<b>Génie Électrique et Informatique</b>
-</td>
-</tr>
+- <img src="https://flagcdn.com/w160/in.png" width="24" alt="" /> **India** — Bachelor of Engineering in Information Science and Engineering, MVJ College of Engineering (2020–2024)
+- <img src="https://flagcdn.com/w160/lt.png" width="24" alt="" /> **Lithuania** — MSc Artificial Intelligence in Computer Science, Kaunas University of Technology (2025–Present)
+- <img src="https://flagcdn.com/w160/fr.png" width="24" alt="" /> **France** — Erasmus+ exchange, Génie Électrique et Informatique, INSA Toulouse (September 2026–January 2027)
 
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/2020–2024-003399?style=flat-square"/>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/2025–Present-006A44?style=flat-square"/>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Present-C1272D?style=flat-square"/>
-<br/>
-<sub>Sep 2026 – Jan 2027</sub>
-</td>
-</tr>
-</table>
+<p><img src="https://flagcdn.com/w160/eu.png" width="24" alt="" /> Open to early-career opportunities in Europe from February 2027.</p>
 
-<div align="center">
+## GitHub Activity
 
-<img src="https://flagcdn.com/w160/eu.png" width="45" alt="European Union"/>
+[View contribution activity on GitHub](https://github.com/ShankarTikaram?tab=overview)
 
-**International Education · European Perspective**
+## Contact
 
-<img src="https://img.shields.io/badge/EUROPEAN-ACADEMIC_EXPERIENCE-003399?style=for-the-badge&labelColor=161B22"/>
+Available from **February 2027** for Junior AI/ML Engineer, Computer Vision Engineer and Graduate Trainee opportunities.
 
-</div>
-
----
-## 07 // GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShankarTikaram&bg_color=0d1117&color=E6EDF3&line=527DDB&point=FFCC00&area=true&area_color=003399&hide_border=true&custom_title=Engineering%20Contribution%20Activity" width="98%" alt="GitHub contribution activity"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ShankarTikaram&theme=dark&hide_border=true&background=0D1117&ring=527DDB&fire=FFCC00&currStreakLabel=FDB913&sideLabels=E6EDF3&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## 08 // Professional Opportunities
-
-<div align="center">
-
-### Open to Junior AI/ML Engineer Opportunities
-
-**Available from February 2027**
-
-Interested in AI/ML engineering opportunities, research collaborations and open-source projects.
-
-<img src="https://img.shields.io/badge/COMPUTER_VISION-006A44?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-003399?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DEEP_LEARNING-C1272D?style=for-the-badge"/>
-
-<br/><br/>
-
-<a href="https://github.com/ShankarTikaram">
-  <img src="https://img.shields.io/badge/GITHUB_PROFILE-003399?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="./assets/gold-learn.svg" alt="LEARN"/>
-<img src="https://img.shields.io/badge/EXPERIMENT-006A44?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ENGINEER-C1272D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/INNOVATE-003399?style=for-the-badge"/>
-
-<br/><br/>
-
-**Transforming knowledge into intelligent solutions.**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003399,25:FFCC00,50:FDB913,75:006A44,100:C1272D&height=110&section=footer" width="100%"/>
-
-</div>
+[GitHub profile](https://github.com/ShankarTikaram) · [LinkedIn profile](https://www.linkedin.com/in/shankar-t-46bab8277/)
