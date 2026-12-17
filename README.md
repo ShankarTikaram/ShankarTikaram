@@ -34,6 +34,18 @@ Fine-tuned YOLOv8s to detect people and dogs in thermal infrared images. The ori
 
 [View the thermal detection repository](https://github.com/ShankarTikaram/thermal-object-detection-yolov8)
 
+### SOLO12 Quadruped Robotics — AI-Driven Neuromorphic Locomotion
+
+**Robotics · Neuromorphic Computing**
+
+**Collaborative project · Private repository**
+
+![PyBullet](https://img.shields.io/badge/PyBullet-003399?style=flat-square) ![PCA](https://img.shields.io/badge/PCA-006A44?style=flat-square) ![MLP encoders](https://img.shields.io/badge/MLP_encoders-C1272D?style=flat-square)
+
+I contributed to principal component analysis (PCA) for dimensionality reduction, multilayer perceptron (MLP) encoders and knowledge distillation. The team reduced the artificial neural network (ANN) from **132 inputs to 16 (an 87.9% reduction)** and achieved comparable locomotion in PyBullet simulation.
+
+Deployment of a spiking neural network (SNN) on the SynSense Xylo IMU is ongoing research at INSA Toulouse.
+
 ### Explainable AI for Network Intrusion Detection
 
 **Machine Learning · Cybersecurity · Explainable AI**
