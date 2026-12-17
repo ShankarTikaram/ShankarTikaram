@@ -92,13 +92,34 @@ Used Python to evaluate autoencoder reconstruction error for scoring fall-relate
 
 Investigating AI-driven road network extraction from aerial imagery and OpenStreetMap to support emergency routing applications. The Python and PyTorch workflow combines geospatial processing, semantic segmentation, road graph extraction, graph neural networks for refinement and HMM-based map matching, with an emphasis on reproducibility and failure-mode analysis.
 
-### LLM Code Generation and Evaluation
+### LLM Code Generation and Evaluation — Team Horizon
 
 **Generative AI · Collaborative Research**
 
 ![Python](https://img.shields.io/badge/Python-003399?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-C1272D?style=flat-square)
 
-Team Horizon is a collaborative code-generation and evaluation project. My contribution was preparing MBPP benchmark tasks and documenting the preparation in a Jupyter notebook and dataset notes through a merged pull request.
+Team Horizon is a collaborative AI research project that investigates how different large language model (LLM) architectures handle identical programming tasks from the Mostly Basic Python Problems (MBPP) dataset.
+
+**Individual contributions**
+
+- Prepared, structured and documented the MBPP dataset for standardized evaluation.
+- Implemented **System B — Compiler-Feedback LLM** to refine generated code iteratively using compiler feedback.
+- Designed and implemented **System C — Agentic LLM** to explore agentic workflows for code generation, refinement and evaluation.
+- Ran comparative experiments across three architectures.
+  - **System A** used one-shot LLM code generation.
+  - **System B** used compiler feedback to refine generated code.
+  - **System C** used an agentic workflow for code generation.
+- Evaluated all three approaches on identical MBPP tasks using code correctness, execution time and token usage.
+- Investigated architectural limitations and trade-offs across the three approaches.
+- Contributed the MBPP dataset preparation through a merged GitHub pull request.
+
+**Technologies**
+
+Python, large language models (LLMs), agentic AI, compiler feedback, MBPP, LLM evaluation, Git and GitHub.
+
+**Engineering workflow**
+
+Dataset preparation → System B implementation → System C design and implementation → Comparative experimentation → Performance evaluation → Limitations analysis → GitHub contribution.
 
 [View the original Team Horizon repository](https://github.com/Yogadarsa/Team-Horizon) · [View my dataset preparation pull request](https://github.com/Yogadarsa/Team-Horizon/pull/1)
 
